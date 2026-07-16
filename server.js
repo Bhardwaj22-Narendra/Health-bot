@@ -10,7 +10,7 @@ const VERIFY_TOKEN = "mediguide123";
 const PHONE_NUMBER_ID = "1084141721459464";
 
 // Replace with your own Meta WhatsApp Access Token
-const ACCESS_TOKEN = "EAAg3dq1xfZBkBRk3ZCOjxKxNXRM9MZCEZCGtSZBk4wxytLDMZCsZAqXwmM0ZCoDQCMNq8Om70pu0dwSH3kMvzZBZAd1UBvriFLya73JFZAy7AferZCTR39CBwisVX2m5nsMlONDwjDlSUaAWIqc6qlbJtBhZAd5El8kPfNsz3w3dtUuZBrViVtWV2ZANt2EPOEBFd5x2QZDZD";
+const ACCESS_TOKEN = ";
 
 // ================= HOME =================
 
